@@ -20,8 +20,7 @@
       rel="stylesheet"
     />
     <link rel="icon" href="./favicon.ico" />
-    <link rel="stylesheet" href="./assets/vendor/normalize.css" />
-    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/index.css" />
   </head>
   <body class="page">
     <header class="header">
@@ -34,24 +33,24 @@
       </nav>
     </header>
     <main class="page__main-content">
-      <div class="decks" id="home">
-        <h2 class="decks__title">My Decks</h2>
-        <ul class="decks__list decks__list__display-contents"></ul>
+      <div class="gallery" id="home">
+        <h2 class="gallery__title">My Decks</h2>
+        <ul class="gallery__list gallery__list__display-contents"></ul>
         <template id="deck__card">
-          <li class="deck deck_color_green">
-            <h3 class="deck__title"></h3>
-            <div class="deck__row">
-              <p class="deck__count"></p>
-              <a class="deck__link" href="#"></a>
+          <li class="card card_color_green">
+            <h3 class="card__title"></h3>
+            <div class="card__row">
+              <p class="card__count"></p>
+              <a class="card__link" href="#"></a>
               <button
                 type="button"
                 aria-label="Delete this deck."
-                class="deck__delete-btn"
+                class="card__delete-btn"
               ></button>
             </div>
           </li>
         </template>
-        <button type="button" class="decks__new-deck-btn">+ New Deck</button>
+        <button type="button" class="gallery__new-card-btn">+ New Deck</button>
       </div>
       <section id="not-found" class="not-found">
         <h4 class="not-found__status-code">404</h4>

@@ -3,7 +3,7 @@ import { hexToString } from "./colors.js";
 import { renderCarouselView } from "./carousel.js";
 
 const deckList = document.querySelector(
-  ".decks__list.decks__list__display-contents",
+  ".gallery__list.gallery__list__display-contents",
 );
 const deckTemplate = document.querySelector("#deck__card");
 
@@ -15,17 +15,17 @@ export const mainContent = document.querySelector(".page__main-content");
 
 function createDeckEl(item) {
   const clone = deckTemplate.content.cloneNode(true);
-  const nameEl = clone.querySelector(".deck__title");
-  const countEl = clone.querySelector(".deck__count");
+  const nameEl = clone.querySelector(".card__title");
+  const countEl = clone.querySelector(".card__count");
   const string = hexToString(item.color);
-  const colorName = "deck_color_" + string;
+  const colorName = "card_color_" + string;
   nameEl.textContent = item.name;
   countEl.textContent =
     item.cards.length === 1 ? "1 card" : `${item.cards.length} cards`;
-  const deleteBtn = clone.querySelector(".deck__delete-btn");
-  const cardEl = clone.querySelector(".deck");
+  const deleteBtn = clone.querySelector(".card__delete-btn");
+  const cardEl = clone.querySelector(".card");
   cardEl.classList.add(colorName);
-  const linkEl = clone.querySelector(".deck__link");
+  const linkEl = clone.querySelector(".card__link");
   linkEl.href = `#carousel/${item.id}`;
   deleteBtn.addEventListener("click", function () {
     deleteDeckByID(item.id);
