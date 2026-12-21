@@ -33,7 +33,7 @@
       </nav>
     </header>
     <main class="page__main-content">
-      <div class="gallery" id="home">
+      <section class="gallery" id="home">
         <h2 class="gallery__title">My Decks</h2>
         <ul class="gallery__list gallery__list__display-contents"></ul>
         <template id="deck__card">
@@ -51,7 +51,32 @@
           </li>
         </template>
         <button type="button" class="gallery__new-card-btn">+ New Deck</button>
-      </div>
+      </section>
+      <section class="gallery" id="deck-view" hidden>
+        <div class="gallery__header">
+          <h2 class="gallery__title"></h2>
+          <button type="button" class="gallery__practice-btn">Practice</button>
+        </div>
+        <ul class="gallery__list gallery__list__display-contents"></ul>
+        <button type="button" class="gallery__new-card-btn">+ New Card</button>
+        <template id="flashcard-template">
+          <li class="card">
+            <h3 class="card__title"></h3>
+            <div class="card__row">
+              <button
+                type="button"
+                aria-label="Flip this flashcard."
+                class="card__flip-btn"
+              ></button>
+              <button
+                type="button"
+                aria-label="Delete this card."
+                class="card__delete-btn"
+              ></button>
+            </div>
+          </li>
+        </template>
+      </section>
       <section id="not-found" class="not-found">
         <h4 class="not-found__status-code">404</h4>
         <p class="not-found__text">Sorry, nothing found!</p>

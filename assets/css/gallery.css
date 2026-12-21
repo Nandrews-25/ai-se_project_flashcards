@@ -7,6 +7,21 @@
   gap: 20px;
 }
 
+.gallery[hidden] {
+  display: none;
+}
+
+.gallery__header {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gallery__header .gallery__title {
+  padding-bottom: 0;
+}
+
 .gallery__title {
   font-weight: 700;
   font-size: 40px;
