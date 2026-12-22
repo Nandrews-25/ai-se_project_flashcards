@@ -22,6 +22,23 @@
   padding-bottom: 0;
 }
 
+.gallery__practice-btn {
+  background-color: #fff;
+  border: 2px solid #1a1a1a80;
+  border-radius: 8px;
+  color: #1a1a1a;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 12px 20px;
+}
+
+.gallery__practice-btn:hover {
+  background-color: #c5c5c5;
+}
+
 .gallery__title {
   font-weight: 700;
   font-size: 40px;
@@ -42,6 +59,7 @@
 
 .gallery__new-card-btn {
   grid-column: 1;
+  font-family: inherit;
   font-weight: 700;
   font-size: 24px;
   line-height: 1.2;
@@ -65,6 +83,12 @@
 .gallery__new-card-btn:hover {
   background-color: #c5c5c5;
   color: #1a1a1a;
+}
+
+.gallery__practice-btn:focus-visible,
+.gallery__new-card-btn:focus-visible {
+  outline: 2px solid #1a1a1a;
+  outline-offset: 3px;
 }
 
 @media (max-width: 800px) {

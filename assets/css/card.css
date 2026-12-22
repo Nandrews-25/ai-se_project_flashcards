@@ -59,6 +59,25 @@
   opacity: 100%;
 }
 
+.card__flip-btn {
+  background-image: url("../images/flip.svg");
+  background-size: contain;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: none;
+  padding: 0;
+  opacity: 50%;
+}
+
+.card__flip-btn:hover,
+.card__flip-btn:focus-visible {
+  opacity: 100%;
+}
+
 .card_color_green {
   background-color: #64d583;
 }

@@ -1,5 +1,6 @@
 import {
   homeSection,
+  deckViewSection,
   aboutSection,
   carouselSection,
   notFoundSection,
@@ -101,6 +102,8 @@ export function renderCarouselView(selectedDeck) {
   showingQuestion = true;
 
   homeSection.style.display = "none";
+  deckViewSection.hidden = true;
+  deckViewSection.style.display = "none";
   aboutSection.style.display = "none";
   carouselSection.style.display = "flex";
   notFoundSection.style.display = "none";
