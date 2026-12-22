@@ -27,6 +27,7 @@ function createFlashcardEl(deck, flashcard) {
     const isFlipped = flipButton.getAttribute("aria-pressed") === "true";
     titleEl.textContent = isFlipped ? flashcard.question : flashcard.answer;
     flipButton.setAttribute("aria-pressed", String(!isFlipped));
+    cardEl.classList.toggle("card_color_white", !isFlipped);
   });
 
   return clone;
