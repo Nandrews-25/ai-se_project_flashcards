@@ -1,3 +1,4 @@
+import { pageElement } from "./index.js";
 import { hexToString } from "./colors.js";
 
 const homeSection = document.querySelector("#home");
@@ -41,6 +42,7 @@ export function renderDeckView(deck) {
   carouselSection.style.display = "none";
   notFoundSection.style.display = "none";
   mainContent.classList.remove("page__main-content_location_carousel");
+  pageElement.classList.remove("page_no-mobile-bar");
 
   deckViewTitle.textContent = deck.name;
   deckViewList.replaceChildren();

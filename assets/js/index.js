@@ -14,6 +14,7 @@ export const aboutSection = document.querySelector("#about");
 export const carouselSection = document.querySelector("#carousel");
 export const notFoundSection = document.getElementById("not-found");
 export const mainContent = document.querySelector(".page__main-content");
+export const pageElement = document.querySelector(".page");
 
 function createDeckEl(item) {
   const clone = deckTemplate.content.cloneNode(true);
@@ -48,6 +49,7 @@ function renderHomeView() {
   carouselSection.style.display = "none";
   notFoundSection.style.display = "none";
   mainContent.classList.remove("page__main-content_location_carousel");
+  pageElement.classList.remove("page_no-mobile-bar");
 }
 
 function renderAboutView() {
@@ -58,6 +60,7 @@ function renderAboutView() {
   carouselSection.style.display = "none";
   notFoundSection.style.display = "none";
   mainContent.classList.remove("page__main-content_location_carousel");
+  pageElement.classList.remove("page_no-mobile-bar");
 }
 
 function renderNotFoundView() {
@@ -68,6 +71,7 @@ function renderNotFoundView() {
   carouselSection.style.display = "none";
   notFoundSection.style.display = "block";
   mainContent.classList.remove("page__main-content_location_carousel");
+  pageElement.classList.add("page_no-mobile-bar");
 }
 
 /**

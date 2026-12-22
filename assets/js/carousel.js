@@ -5,6 +5,7 @@ import {
   carouselSection,
   notFoundSection,
   mainContent,
+  pageElement,
 } from "./index.js";
 import { hexToString, removeColorClasses } from "./colors.js";
 
@@ -108,6 +109,7 @@ export function renderCarouselView(selectedDeck) {
   carouselSection.style.display = "flex";
   notFoundSection.style.display = "none";
   mainContent.classList.add("page__main-content_location_carousel");
+  pageElement.classList.add("page_no-mobile-bar");
 
   const colorName = hexToString(deck.color);
 
