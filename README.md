@@ -16,7 +16,6 @@ Open `index.html` in a browser, or use the deployed version on [GitHub Pages](ht
 
 Select a deck to open it. Choose **Practice** to launch the carousel, then use the arrow and flip buttons to study.
 
-
 ## Project Pitch Video
- 
- Check out [this video](https://drive.google.com/file/d/1pVg2AsDbBUtCgfb_XwPY6F893w9uPBdo/view?usp=sharing), where I describe my project and some challenges I faced while building it.
+
+Check out [this video](https://drive.google.com/file/d/1pVg2AsDbBUtCgfb_XwPY6F893w9uPBdo/view?usp=sharing), where I describe my project and some challenges I faced while building it.

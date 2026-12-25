@@ -18,7 +18,7 @@
 
 .carousel__card.carousel__card-text {
   font-weight: 700;
-  font-size: 42px;
+  font-size: 32px;
   align-items: center;
 }
 
@@ -31,6 +31,7 @@
     ". flip .";
   column-gap: 20px;
   row-gap: 20px;
+  align-items: center;
 }
 
 .carousel__card {

@@ -29,3 +29,10 @@
 .nav__link:hover {
   text-decoration: underline;
 }
+
+@media (max-width: 600px) {
+  .nav__links {
+    gap: 10px;
+    padding: 0;
+  }
+}

@@ -67,4 +67,8 @@
     border-color: #c5c5c5;
     color: #1a1a1a80;
   }
+
+  #deck-view .gallery__new-card-item {
+    position: absolute;
+  }
 }

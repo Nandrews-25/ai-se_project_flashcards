@@ -9,6 +9,7 @@ const notFoundSection = document.getElementById("not-found");
 const mainContent = document.querySelector(".page__main-content");
 const deckViewTitle = deckViewSection.querySelector(".gallery__title");
 const deckViewList = deckViewSection.querySelector(".gallery__list");
+const newCardListItem = deckViewList.querySelector(".gallery__new-card-item");
 const flashcardTemplate = document.querySelector("#flashcard-template");
 const practiceButton = deckViewSection.querySelector(".gallery__practice-btn");
 
@@ -37,7 +38,7 @@ function createFlashcardEl(deck, flashcard) {
 export function renderDeckView(deck) {
   homeSection.style.display = "none";
   deckViewSection.hidden = false;
-  deckViewSection.style.display = "block";
+  deckViewSection.style.display = "grid";
   aboutSection.style.display = "none";
   carouselSection.style.display = "none";
   notFoundSection.style.display = "none";
@@ -49,6 +50,7 @@ export function renderDeckView(deck) {
   deck.cards.forEach((flashcard) => {
     deckViewList.append(createFlashcardEl(deck, flashcard));
   });
+  deckViewList.append(newCardListItem);
 
   practiceButton.onclick = function () {
     window.location.hash = `carousel/${deck.id}`;
